@@ -13,6 +13,7 @@ Cheers,
 Abhishek & Henry
 
 ## Resources
+* General onboarding - https://github.com/Green-Software-Foundation/onboarding/wiki
 * [Meeting Schedule](https://lists.greensoftware.io/g/standards/calendar) (Members Only)
 * [Shared Google Drive](https://drive.google.com/drive/u/3/folders/1DlakUzce0VDTlO4eTs_grqWgIYlW6I1k) (Members Only)
 * [Slack Channel](https://greensoftware-zzk1035.slack.com/archives/C024C0GB3LP) (Members Only)
