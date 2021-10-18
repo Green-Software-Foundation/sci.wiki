@@ -1,4 +1,4 @@
-## Welcome to the Standards Working Group.
+# Welcome to the Standards Working Group.
 
 To find details of the projects we are working on, please read our Handbook, which includes details about getting involved.
 
