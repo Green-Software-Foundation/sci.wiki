@@ -1,0 +1,1 @@
+Welcome to the [Standards Working Group](https://github.com/Green-Software-Foundation/software_carbon_intensity/wiki/Welcome-to-the-Standards-Working-Group.).
